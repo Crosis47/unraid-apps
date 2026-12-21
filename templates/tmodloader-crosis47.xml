@@ -13,7 +13,7 @@
   <Overview>Run a modded Terraria dedicated server with a web dashboard for worlds, Workshop mods, players, settings, backups, and restart schedules. First startup needs internet access. Find the one-time setup code in the container logs, then open WebUI to create your administrator credential. Use dedicated data and backup folders, and keep the dashboard on a trusted LAN or behind an HTTPS reverse proxy. See the README for installation and configuration. Independently maintained; not affiliated with Re-Logic or the tModLoader team.</Overview>
   <Category>GameServers:</Category>
   <ExtraSearchTerms>terraria tmodloader mods workshop</ExtraSearchTerms>
-  <Icon>https://media.sys.truenas.net/apps/tmodloader/icons/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Crosis47/unraid-apps/master/images/tmodloader-crosis47-icon.png</Icon>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
   <ExtraParams>--stop-timeout=120</ExtraParams>
   <License>https://github.com/Crosis47/unraid-apps/blob/master/LICENSE</License>
